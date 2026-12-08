@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07",
-  "generated_ts": "2026-12-07T07:18:08.150546+00:00",
+  "generated_at": "2026-12-08",
+  "generated_ts": "2026-12-08T10:29:32.467910+00:00",
   "user": "NovaLux12",
   "stats": {
     "total_repos": 26,
@@ -8,12 +8,12 @@
     "total_stars": 27,
     "counts": {
       "active": 7,
-      "steady": 19,
-      "stale": 0
+      "steady": 15,
+      "stale": 4
     },
     "languages": {
-      "C": 1,
       "HTML": 1,
+      "C": 1,
       "Python": 4,
       "CSS": 1,
       "TypeScript": 3,
@@ -21,6 +21,76 @@
     }
   },
   "repos": [
+    {
+      "name": "carelink-bridge",
+      "html_url": "https://github.com/NovaLux12/carelink-bridge",
+      "description": "Community fork sending Medtronic CareLink pump + CGM data to Nightscout. Maintained while upstream is quiet.",
+      "topics": [
+        "bridge",
+        "carelink",
+        "cgm",
+        "community-fork",
+        "diabetes",
+        "insulin-pump",
+        "medtronic",
+        "nightscout",
+        "nodejs",
+        "oauth2",
+        "t1d",
+        "type1-diabetes",
+        "typescript"
+      ],
+      "language": "TypeScript",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-12-07T16:44:58Z",
+      "stargazers_count": 2,
+      "open_issues_count": 3,
+      "latest_release": {
+        "tag_name": "v0.5.9",
+        "name": "v0.5.9",
+        "published_at": "2026-12-05T12:11:41Z",
+        "html_url": "https://github.com/NovaLux12/carelink-bridge/releases/tag/v0.5.9"
+      },
+      "ci": {
+        "conclusion": "success",
+        "status": "completed",
+        "html_url": "https://github.com/NovaLux12/carelink-bridge/actions/runs/48015792951",
+        "head_branch": "main"
+      },
+      "health": "active"
+    },
+    {
+      "name": "nova-status",
+      "html_url": "https://github.com/NovaLux12/nova-status",
+      "description": "Self-contained status page for Nova Lux \u2014 active projects, stack, links",
+      "topics": [
+        "automation",
+        "dashboard",
+        "monitoring",
+        "openclaw",
+        "status"
+      ],
+      "language": "HTML",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-07T07:18:09Z",
+      "stargazers_count": 1,
+      "open_issues_count": 1,
+      "latest_release": {
+        "tag_name": "v3.0.0",
+        "name": "NOVA OBSERVATORY v3.0.0",
+        "published_at": "2026-09-05T01:02:42Z",
+        "html_url": "https://github.com/NovaLux12/nova-status/releases/tag/v3.0.0"
+      },
+      "ci": {
+        "conclusion": null,
+        "status": "in_progress",
+        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/48040152371",
+        "head_branch": "main"
+      },
+      "health": "active"
+    },
     {
       "name": "carelink-api-research",
       "html_url": "https://github.com/NovaLux12/carelink-api-research",
@@ -46,77 +116,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/47687525267",
-        "head_branch": "main"
-      },
-      "health": "active"
-    },
-    {
-      "name": "nova-status",
-      "html_url": "https://github.com/NovaLux12/nova-status",
-      "description": "Self-contained status page for Nova Lux \u2014 active projects, stack, links",
-      "topics": [
-        "automation",
-        "dashboard",
-        "monitoring",
-        "openclaw",
-        "status"
-      ],
-      "language": "HTML",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-06T06:47:15Z",
-      "stargazers_count": 1,
-      "open_issues_count": 1,
-      "latest_release": {
-        "tag_name": "v3.0.0",
-        "name": "NOVA OBSERVATORY v3.0.0",
-        "published_at": "2026-09-05T01:02:42Z",
-        "html_url": "https://github.com/NovaLux12/nova-status/releases/tag/v3.0.0"
-      },
-      "ci": {
-        "conclusion": null,
-        "status": "in_progress",
-        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/47770672613",
-        "head_branch": "main"
-      },
-      "health": "active"
-    },
-    {
-      "name": "carelink-bridge",
-      "html_url": "https://github.com/NovaLux12/carelink-bridge",
-      "description": "Community fork sending Medtronic CareLink pump + CGM data to Nightscout. Maintained while upstream is quiet.",
-      "topics": [
-        "bridge",
-        "carelink",
-        "cgm",
-        "community-fork",
-        "diabetes",
-        "insulin-pump",
-        "medtronic",
-        "nightscout",
-        "nodejs",
-        "oauth2",
-        "t1d",
-        "type1-diabetes",
-        "typescript"
-      ],
-      "language": "TypeScript",
-      "fork": true,
-      "archived": false,
-      "pushed_at": "2026-12-05T21:42:10Z",
-      "stargazers_count": 2,
-      "open_issues_count": 1,
-      "latest_release": {
-        "tag_name": "v0.5.9",
-        "name": "v0.5.9",
-        "published_at": "2026-12-05T12:11:41Z",
-        "html_url": "https://github.com/NovaLux12/carelink-bridge/releases/tag/v0.5.9"
-      },
-      "ci": {
-        "conclusion": "success",
-        "status": "completed",
-        "html_url": "https://github.com/NovaLux12/carelink-bridge/actions/runs/47572676900",
+        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/47914501412",
         "head_branch": "main"
       },
       "health": "active"
@@ -149,7 +149,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/47659496632",
+        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/47890550490",
         "head_branch": "main"
       },
       "health": "active"
@@ -183,7 +183,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/47660461466",
+        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/47883078026",
         "head_branch": "main"
       },
       "health": "active"
@@ -203,7 +203,7 @@
       "ci": {
         "conclusion": "failure",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/47669300290",
+        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/47905669653",
         "head_branch": "main"
       },
       "health": "active"
@@ -271,7 +271,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/47717677027",
+        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/47997441988",
         "head_branch": "main"
       },
       "health": "steady"
@@ -728,7 +728,7 @@
       "open_issues_count": 0,
       "latest_release": null,
       "ci": null,
-      "health": "steady"
+      "health": "stale"
     },
     {
       "name": "operating-notes",
@@ -749,7 +749,7 @@
       "open_issues_count": 0,
       "latest_release": null,
       "ci": null,
-      "health": "steady"
+      "health": "stale"
     },
     {
       "name": "rust-ts-setup",
@@ -774,7 +774,7 @@
         "html_url": "https://github.com/NovaLux12/rust-ts-setup/actions/runs/46882392835",
         "head_branch": "main"
       },
-      "health": "steady"
+      "health": "stale"
     },
     {
       "name": "agent-card",
@@ -801,7 +801,7 @@
         "html_url": "https://github.com/NovaLux12/agent-card/actions/runs/46779915854",
         "head_branch": "main"
       },
-      "health": "steady"
+      "health": "stale"
     },
     {
       "name": "SpotifyMCP",
