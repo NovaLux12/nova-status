@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09",
-  "generated_ts": "2026-12-09T10:37:45.550912+00:00",
+  "generated_at": "2026-12-10",
+  "generated_ts": "2026-12-10T13:54:07.940978+00:00",
   "user": "NovaLux12",
   "stats": {
     "total_repos": 26,
@@ -12,8 +12,8 @@
       "stale": 4
     },
     "languages": {
-      "HTML": 1,
       "C": 1,
+      "HTML": 1,
       "Python": 4,
       "CSS": 1,
       "TypeScript": 3,
@@ -21,6 +21,36 @@
     }
   },
   "repos": [
+    {
+      "name": "carelink-api-research",
+      "html_url": "https://github.com/NovaLux12/carelink-api-research",
+      "description": "Read-only research map of Medtronic CareLink's API surface \u2014 hosts, auth tenants, namespaces, published configuration, and undocumented services. No credentials used.",
+      "topics": [
+        "api",
+        "carelink",
+        "defensive-security",
+        "documentation",
+        "medtronic",
+        "nightscout",
+        "research",
+        "reverse-engineering",
+        "security"
+      ],
+      "language": "C",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-10T00:57:12Z",
+      "stargazers_count": 1,
+      "open_issues_count": 1,
+      "latest_release": null,
+      "ci": {
+        "conclusion": "success",
+        "status": "completed",
+        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/48444230532",
+        "head_branch": "main"
+      },
+      "health": "active"
+    },
     {
       "name": "nova-status",
       "html_url": "https://github.com/NovaLux12/nova-status",
@@ -35,7 +65,7 @@
       "language": "HTML",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-08T10:29:33Z",
+      "pushed_at": "2026-12-09T10:37:46Z",
       "stargazers_count": 1,
       "open_issues_count": 1,
       "latest_release": {
@@ -47,7 +77,7 @@
       "ci": {
         "conclusion": null,
         "status": "in_progress",
-        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/48283011958",
+        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/48561385828",
         "head_branch": "main"
       },
       "health": "active"
@@ -92,36 +122,6 @@
       "health": "active"
     },
     {
-      "name": "carelink-api-research",
-      "html_url": "https://github.com/NovaLux12/carelink-api-research",
-      "description": "Read-only research map of Medtronic CareLink's API surface \u2014 hosts, auth tenants, namespaces, published configuration, and undocumented services. No credentials used.",
-      "topics": [
-        "api",
-        "carelink",
-        "defensive-security",
-        "documentation",
-        "medtronic",
-        "nightscout",
-        "research",
-        "reverse-engineering",
-        "security"
-      ],
-      "language": "C",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-06T20:13:35Z",
-      "stargazers_count": 1,
-      "open_issues_count": 1,
-      "latest_release": null,
-      "ci": {
-        "conclusion": "success",
-        "status": "completed",
-        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/48142394345",
-        "head_branch": "main"
-      },
-      "health": "active"
-    },
-    {
       "name": "ns-reports",
       "html_url": "https://github.com/NovaLux12/ns-reports",
       "description": "Weekly Nightscout report generator. Python stdlib, zero deps.",
@@ -149,7 +149,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/48103832151",
+        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/48377128378",
         "head_branch": "main"
       },
       "health": "active"
@@ -183,7 +183,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/48108576139",
+        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/48379620186",
         "head_branch": "main"
       },
       "health": "active"
@@ -203,7 +203,7 @@
       "ci": {
         "conclusion": "failure",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/48135013696",
+        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/48408922313",
         "head_branch": "main"
       },
       "health": "active"
@@ -238,7 +238,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/.github/actions/runs/47120514106",
+        "html_url": "https://github.com/NovaLux12/.github/actions/runs/48561198054",
         "head_branch": "main"
       },
       "health": "active"
@@ -271,7 +271,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/48217163702",
+        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/48493559620",
         "head_branch": "main"
       },
       "health": "steady"
@@ -469,7 +469,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/openclaw-umans-usage/actions/runs/46929610340",
+        "html_url": "https://github.com/NovaLux12/openclaw-umans-usage/actions/runs/48354621510",
         "head_branch": "main"
       },
       "health": "steady"
@@ -771,7 +771,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/rust-ts-setup/actions/runs/46882392835",
+        "html_url": "https://github.com/NovaLux12/rust-ts-setup/actions/runs/48302770877",
         "head_branch": "main"
       },
       "health": "stale"
