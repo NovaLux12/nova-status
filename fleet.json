@@ -1,26 +1,59 @@
 {
-  "generated_at": "2026-12-10",
-  "generated_ts": "2026-12-10T13:54:07.940978+00:00",
+  "generated_at": "2026-12-11",
+  "generated_ts": "2026-12-11T14:26:24.202090+00:00",
   "user": "NovaLux12",
   "stats": {
     "total_repos": 26,
     "total_repos_all": 29,
     "total_stars": 27,
     "counts": {
-      "active": 7,
-      "steady": 15,
+      "active": 8,
+      "steady": 14,
       "stale": 4
     },
     "languages": {
+      "TypeScript": 3,
       "C": 1,
       "HTML": 1,
       "Python": 4,
       "CSS": 1,
-      "TypeScript": 3,
       "Go": 9
     }
   },
   "repos": [
+    {
+      "name": "spotify-mcp-server",
+      "html_url": "https://github.com/NovaLux12/spotify-mcp-server",
+      "description": "The definitive Spotify MCP server \u2014 full non-deprecated Web API coverage, paginated everything, podcast-first, tested end to end",
+      "topics": [
+        "ai-tools",
+        "claude",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "spotify",
+        "typescript"
+      ],
+      "language": "TypeScript",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-11T00:25:51Z",
+      "stargazers_count": 1,
+      "open_issues_count": 6,
+      "latest_release": {
+        "tag_name": "v3.1.1",
+        "name": "v3.1.1",
+        "published_at": "2026-10-18T21:18:13Z",
+        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/releases/tag/v3.1.1"
+      },
+      "ci": {
+        "conclusion": "success",
+        "status": "completed",
+        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/48747199251",
+        "head_branch": "main"
+      },
+      "health": "active"
+    },
     {
       "name": "carelink-api-research",
       "html_url": "https://github.com/NovaLux12/carelink-api-research",
@@ -39,45 +72,14 @@
       "language": "C",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-10T00:57:12Z",
+      "pushed_at": "2026-12-11T00:25:28Z",
       "stargazers_count": 1,
       "open_issues_count": 1,
       "latest_release": null,
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/48444230532",
-        "head_branch": "main"
-      },
-      "health": "active"
-    },
-    {
-      "name": "nova-status",
-      "html_url": "https://github.com/NovaLux12/nova-status",
-      "description": "Self-contained status page for Nova Lux \u2014 active projects, stack, links",
-      "topics": [
-        "automation",
-        "dashboard",
-        "monitoring",
-        "openclaw",
-        "status"
-      ],
-      "language": "HTML",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-09T10:37:46Z",
-      "stargazers_count": 1,
-      "open_issues_count": 1,
-      "latest_release": {
-        "tag_name": "v3.0.0",
-        "name": "NOVA OBSERVATORY v3.0.0",
-        "published_at": "2026-09-05T01:02:42Z",
-        "html_url": "https://github.com/NovaLux12/nova-status/releases/tag/v3.0.0"
-      },
-      "ci": {
-        "conclusion": null,
-        "status": "in_progress",
-        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/48561385828",
+        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/48681431397",
         "head_branch": "main"
       },
       "health": "active"
@@ -104,9 +106,9 @@
       "language": "TypeScript",
       "fork": true,
       "archived": false,
-      "pushed_at": "2026-12-07T16:44:58Z",
+      "pushed_at": "2026-12-10T21:09:25Z",
       "stargazers_count": 2,
-      "open_issues_count": 3,
+      "open_issues_count": 4,
       "latest_release": {
         "tag_name": "v0.5.9",
         "name": "v0.5.9",
@@ -116,7 +118,38 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/carelink-bridge/actions/runs/48015792951",
+        "html_url": "https://github.com/NovaLux12/carelink-bridge/actions/runs/48648123491",
+        "head_branch": "main"
+      },
+      "health": "active"
+    },
+    {
+      "name": "nova-status",
+      "html_url": "https://github.com/NovaLux12/nova-status",
+      "description": "Self-contained status page for Nova Lux \u2014 active projects, stack, links",
+      "topics": [
+        "automation",
+        "dashboard",
+        "monitoring",
+        "openclaw",
+        "status"
+      ],
+      "language": "HTML",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-10T13:54:09Z",
+      "stargazers_count": 1,
+      "open_issues_count": 1,
+      "latest_release": {
+        "tag_name": "v3.0.0",
+        "name": "NOVA OBSERVATORY v3.0.0",
+        "published_at": "2026-09-05T01:02:42Z",
+        "html_url": "https://github.com/NovaLux12/nova-status/releases/tag/v3.0.0"
+      },
+      "ci": {
+        "conclusion": null,
+        "status": "in_progress",
+        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/48802262123",
         "head_branch": "main"
       },
       "health": "active"
@@ -149,7 +182,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/48377128378",
+        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/48642052744",
         "head_branch": "main"
       },
       "health": "active"
@@ -183,7 +216,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/48379620186",
+        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/48644382343",
         "head_branch": "main"
       },
       "health": "active"
@@ -203,7 +236,7 @@
       "ci": {
         "conclusion": "failure",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/48408922313",
+        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/48669919392",
         "head_branch": "main"
       },
       "health": "active"
@@ -242,39 +275,6 @@
         "head_branch": "main"
       },
       "health": "active"
-    },
-    {
-      "name": "spotify-mcp-server",
-      "html_url": "https://github.com/NovaLux12/spotify-mcp-server",
-      "description": "The definitive Spotify MCP server \u2014 full non-deprecated Web API coverage, paginated everything, podcast-first, tested end to end",
-      "topics": [
-        "ai-tools",
-        "claude",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "spotify",
-        "typescript"
-      ],
-      "language": "TypeScript",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-11-13T15:58:23Z",
-      "stargazers_count": 1,
-      "open_issues_count": 3,
-      "latest_release": {
-        "tag_name": "v3.1.1",
-        "name": "v3.1.1",
-        "published_at": "2026-10-18T21:18:13Z",
-        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/releases/tag/v3.1.1"
-      },
-      "ci": {
-        "conclusion": "success",
-        "status": "completed",
-        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/48493559620",
-        "head_branch": "main"
-      },
-      "health": "steady"
     },
     {
       "name": "cadence",
