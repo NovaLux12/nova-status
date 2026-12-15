@@ -1,73 +1,52 @@
 {
-  "generated_at": "2026-12-14",
-  "generated_ts": "2026-12-14T13:21:24.753605+00:00",
+  "generated_at": "2026-12-15",
+  "generated_ts": "2026-12-15T19:04:38.765495+00:00",
   "user": "NovaLux12",
   "stats": {
     "total_repos": 26,
     "total_repos_all": 29,
     "total_stars": 27,
     "counts": {
-      "active": 9,
-      "steady": 2,
+      "active": 7,
+      "steady": 4,
       "stale": 15
     },
     "languages": {
+      "C": 1,
+      "TypeScript": 3,
       "HTML": 1,
       "CSS": 1,
-      "TypeScript": 3,
-      "C": 1,
       "Python": 4,
       "Go": 9
     }
   },
   "repos": [
     {
-      "name": "nova-status",
-      "html_url": "https://github.com/NovaLux12/nova-status",
-      "description": "Self-contained status page for Nova Lux \u2014 active projects, stack, links",
+      "name": "carelink-api-research",
+      "html_url": "https://github.com/NovaLux12/carelink-api-research",
+      "description": "Read-only research map of Medtronic CareLink's API surface \u2014 hosts, auth tenants, namespaces, published configuration, and undocumented services. No credentials used.",
       "topics": [
-        "automation",
-        "dashboard",
-        "monitoring",
-        "openclaw",
-        "status"
+        "api",
+        "carelink",
+        "defensive-security",
+        "documentation",
+        "medtronic",
+        "nightscout",
+        "research",
+        "reverse-engineering",
+        "security"
       ],
-      "language": "HTML",
+      "language": "C",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-13T12:41:15Z",
+      "pushed_at": "2026-12-15T14:57:33Z",
       "stargazers_count": 1,
-      "open_issues_count": 0,
-      "latest_release": {
-        "tag_name": "v3.0.0",
-        "name": "NOVA OBSERVATORY v3.0.0",
-        "published_at": "2026-09-05T01:02:42Z",
-        "html_url": "https://github.com/NovaLux12/nova-status/releases/tag/v3.0.0"
-      },
-      "ci": {
-        "conclusion": null,
-        "status": "in_progress",
-        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/49295877066",
-        "head_branch": "main"
-      },
-      "health": "active"
-    },
-    {
-      "name": "loopwise.uk",
-      "html_url": "https://github.com/NovaLux12/loopwise.uk",
-      "description": "Loopwise Health \u2014 public site (AI-native operations for Type 1 diabetes).",
-      "topics": [],
-      "language": "CSS",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-13T10:12:43Z",
-      "stargazers_count": 0,
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "latest_release": null,
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/49169392723",
+        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/49569460771",
         "head_branch": "main"
       },
       "health": "active"
@@ -88,9 +67,9 @@
       "language": "TypeScript",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-13T01:15:30Z",
+      "pushed_at": "2026-12-15T02:23:28Z",
       "stargazers_count": 1,
-      "open_issues_count": 6,
+      "open_issues_count": 7,
       "latest_release": {
         "tag_name": "v3.1.1",
         "name": "v3.1.1",
@@ -100,7 +79,97 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/49233546854",
+        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/49551699748",
+        "head_branch": "main"
+      },
+      "health": "active"
+    },
+    {
+      "name": "carelink-bridge",
+      "html_url": "https://github.com/NovaLux12/carelink-bridge",
+      "description": "Community fork sending Medtronic CareLink pump + CGM data to Nightscout. Maintained while upstream is quiet.",
+      "topics": [
+        "bridge",
+        "carelink",
+        "cgm",
+        "community-fork",
+        "diabetes",
+        "insulin-pump",
+        "medtronic",
+        "nightscout",
+        "nodejs",
+        "oauth2",
+        "t1d",
+        "type1-diabetes",
+        "typescript"
+      ],
+      "language": "TypeScript",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-12-14T16:44:41Z",
+      "stargazers_count": 2,
+      "open_issues_count": 4,
+      "latest_release": {
+        "tag_name": "v0.5.9",
+        "name": "v0.5.9",
+        "published_at": "2026-12-05T12:11:41Z",
+        "html_url": "https://github.com/NovaLux12/carelink-bridge/releases/tag/v0.5.9"
+      },
+      "ci": {
+        "conclusion": "success",
+        "status": "completed",
+        "html_url": "https://github.com/NovaLux12/carelink-bridge/actions/runs/49493436877",
+        "head_branch": "main"
+      },
+      "health": "active"
+    },
+    {
+      "name": "nova-status",
+      "html_url": "https://github.com/NovaLux12/nova-status",
+      "description": "Self-contained status page for Nova Lux \u2014 active projects, stack, links",
+      "topics": [
+        "automation",
+        "dashboard",
+        "monitoring",
+        "openclaw",
+        "status"
+      ],
+      "language": "HTML",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-14T13:21:25Z",
+      "stargazers_count": 1,
+      "open_issues_count": 0,
+      "latest_release": {
+        "tag_name": "v3.0.0",
+        "name": "NOVA OBSERVATORY v3.0.0",
+        "published_at": "2026-09-05T01:02:42Z",
+        "html_url": "https://github.com/NovaLux12/nova-status/releases/tag/v3.0.0"
+      },
+      "ci": {
+        "conclusion": null,
+        "status": "in_progress",
+        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/49622602913",
+        "head_branch": "main"
+      },
+      "health": "active"
+    },
+    {
+      "name": "loopwise.uk",
+      "html_url": "https://github.com/NovaLux12/loopwise.uk",
+      "description": "Loopwise Health \u2014 public site (AI-native operations for Type 1 diabetes).",
+      "topics": [],
+      "language": "CSS",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-13T10:12:43Z",
+      "stargazers_count": 0,
+      "open_issues_count": 0,
+      "latest_release": null,
+      "ci": {
+        "conclusion": "success",
+        "status": "completed",
+        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/49445435835",
         "head_branch": "main"
       },
       "health": "active"
@@ -138,75 +207,6 @@
       "health": "active"
     },
     {
-      "name": "carelink-api-research",
-      "html_url": "https://github.com/NovaLux12/carelink-api-research",
-      "description": "Read-only research map of Medtronic CareLink's API surface \u2014 hosts, auth tenants, namespaces, published configuration, and undocumented services. No credentials used.",
-      "topics": [
-        "api",
-        "carelink",
-        "defensive-security",
-        "documentation",
-        "medtronic",
-        "nightscout",
-        "research",
-        "reverse-engineering",
-        "security"
-      ],
-      "language": "C",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-11T00:25:28Z",
-      "stargazers_count": 1,
-      "open_issues_count": 1,
-      "latest_release": null,
-      "ci": {
-        "conclusion": "success",
-        "status": "completed",
-        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/49174537484",
-        "head_branch": "main"
-      },
-      "health": "active"
-    },
-    {
-      "name": "carelink-bridge",
-      "html_url": "https://github.com/NovaLux12/carelink-bridge",
-      "description": "Community fork sending Medtronic CareLink pump + CGM data to Nightscout. Maintained while upstream is quiet.",
-      "topics": [
-        "bridge",
-        "carelink",
-        "cgm",
-        "community-fork",
-        "diabetes",
-        "insulin-pump",
-        "medtronic",
-        "nightscout",
-        "nodejs",
-        "oauth2",
-        "t1d",
-        "type1-diabetes",
-        "typescript"
-      ],
-      "language": "TypeScript",
-      "fork": true,
-      "archived": false,
-      "pushed_at": "2026-12-10T21:09:25Z",
-      "stargazers_count": 2,
-      "open_issues_count": 4,
-      "latest_release": {
-        "tag_name": "v0.5.9",
-        "name": "v0.5.9",
-        "published_at": "2026-12-05T12:11:41Z",
-        "html_url": "https://github.com/NovaLux12/carelink-bridge/releases/tag/v0.5.9"
-      },
-      "ci": {
-        "conclusion": "success",
-        "status": "completed",
-        "html_url": "https://github.com/NovaLux12/carelink-bridge/actions/runs/48648123491",
-        "head_branch": "main"
-      },
-      "health": "active"
-    },
-    {
       "name": "ns-reports",
       "html_url": "https://github.com/NovaLux12/ns-reports",
       "description": "Weekly Nightscout report generator. Python stdlib, zero deps.",
@@ -234,7 +234,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/49155171735",
+        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/49429595347",
         "head_branch": "main"
       },
       "health": "active"
@@ -268,7 +268,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/49156059251",
+        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/49423070241",
         "head_branch": "main"
       },
       "health": "active"
@@ -286,7 +286,7 @@
       "open_issues_count": 0,
       "latest_release": null,
       "ci": null,
-      "health": "active"
+      "health": "steady"
     },
     {
       "name": ".github",
@@ -306,7 +306,7 @@
         "html_url": "https://github.com/NovaLux12/.github/actions/runs/48561198054",
         "head_branch": "main"
       },
-      "health": "active"
+      "health": "steady"
     },
     {
       "name": "agent-init",
