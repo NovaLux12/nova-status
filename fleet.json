@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16",
-  "generated_ts": "2026-12-16T11:28:21.833782+00:00",
+  "generated_at": "2026-12-17",
+  "generated_ts": "2026-12-17T05:18:26.225596+00:00",
   "user": "NovaLux12",
   "stats": {
     "total_repos": 26,
@@ -21,6 +21,69 @@
     }
   },
   "repos": [
+    {
+      "name": "cadence",
+      "html_url": "https://github.com/NovaLux12/cadence",
+      "description": "\ud83d\udd14 Cadence \u2014 personal recurring items tracker. Subscriptions, cadence reminders, watchlist, Kuga PHEV running costs. Single dashboard, Telegram alerts at 30/14/7/1 days.",
+      "topics": [
+        "cloudflare-workers",
+        "d1",
+        "personal-finance",
+        "reminders",
+        "subscriptions",
+        "telegram"
+      ],
+      "language": "TypeScript",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-17T00:47:57Z",
+      "stargazers_count": 1,
+      "open_issues_count": 1,
+      "latest_release": {
+        "tag_name": "v0.2.1",
+        "name": "Cadence v0.2.1",
+        "published_at": "2026-10-03T07:09:03Z",
+        "html_url": "https://github.com/NovaLux12/cadence/releases/tag/v0.2.1"
+      },
+      "ci": {
+        "conclusion": "success",
+        "status": "completed",
+        "html_url": "https://github.com/NovaLux12/cadence/actions/runs/49944728909",
+        "head_branch": "dependabot/npm_and_yarn/vite-8.4.4"
+      },
+      "health": "active"
+    },
+    {
+      "name": "nova-status",
+      "html_url": "https://github.com/NovaLux12/nova-status",
+      "description": "Self-contained status page for Nova Lux \u2014 active projects, stack, links",
+      "topics": [
+        "automation",
+        "dashboard",
+        "monitoring",
+        "openclaw",
+        "status"
+      ],
+      "language": "HTML",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-16T11:28:22Z",
+      "stargazers_count": 1,
+      "open_issues_count": 0,
+      "latest_release": {
+        "tag_name": "v3.0.0",
+        "name": "NOVA OBSERVATORY v3.0.0",
+        "published_at": "2026-09-05T01:02:42Z",
+        "html_url": "https://github.com/NovaLux12/nova-status/releases/tag/v3.0.0"
+      },
+      "ci": {
+        "conclusion": null,
+        "status": "in_progress",
+        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/49982525592",
+        "head_branch": "main"
+      },
+      "health": "active"
+    },
     {
       "name": "carelink-bridge",
       "html_url": "https://github.com/NovaLux12/carelink-bridge",
@@ -88,38 +151,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/49750875253",
-        "head_branch": "main"
-      },
-      "health": "active"
-    },
-    {
-      "name": "nova-status",
-      "html_url": "https://github.com/NovaLux12/nova-status",
-      "description": "Self-contained status page for Nova Lux \u2014 active projects, stack, links",
-      "topics": [
-        "automation",
-        "dashboard",
-        "monitoring",
-        "openclaw",
-        "status"
-      ],
-      "language": "HTML",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-15T19:04:40Z",
-      "stargazers_count": 1,
-      "open_issues_count": 0,
-      "latest_release": {
-        "tag_name": "v3.0.0",
-        "name": "NOVA OBSERVATORY v3.0.0",
-        "published_at": "2026-09-05T01:02:42Z",
-        "html_url": "https://github.com/NovaLux12/nova-status/releases/tag/v3.0.0"
-      },
-      "ci": {
-        "conclusion": null,
-        "status": "in_progress",
-        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/49785920940",
+        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/49933284609",
         "head_branch": "main"
       },
       "health": "active"
@@ -149,7 +181,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/49705457240",
+        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/49864977564",
         "head_branch": "main"
       },
       "health": "active"
@@ -169,39 +201,7 @@
       "ci": {
         "conclusion": "failure",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/49701905790",
-        "head_branch": "main"
-      },
-      "health": "active"
-    },
-    {
-      "name": "cadence",
-      "html_url": "https://github.com/NovaLux12/cadence",
-      "description": "\ud83d\udd14 Cadence \u2014 personal recurring items tracker. Subscriptions, cadence reminders, watchlist, Kuga PHEV running costs. Single dashboard, Telegram alerts at 30/14/7/1 days.",
-      "topics": [
-        "cloudflare-workers",
-        "d1",
-        "personal-finance",
-        "reminders",
-        "subscriptions",
-        "telegram"
-      ],
-      "language": "TypeScript",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-13T01:06:59Z",
-      "stargazers_count": 1,
-      "open_issues_count": 0,
-      "latest_release": {
-        "tag_name": "v0.2.1",
-        "name": "Cadence v0.2.1",
-        "published_at": "2026-10-03T07:09:03Z",
-        "html_url": "https://github.com/NovaLux12/cadence/releases/tag/v0.2.1"
-      },
-      "ci": {
-        "conclusion": "success",
-        "status": "completed",
-        "html_url": "https://github.com/NovaLux12/cadence/actions/runs/49049338563",
+        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/49858942630",
         "head_branch": "main"
       },
       "health": "active"
@@ -234,7 +234,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/49688100288",
+        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/49837874914",
         "head_branch": "main"
       },
       "health": "active"
@@ -268,7 +268,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/49689720810",
+        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/49839299651",
         "head_branch": "main"
       },
       "health": "active"
@@ -469,7 +469,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/openclaw-umans-usage/actions/runs/48354621510",
+        "html_url": "https://github.com/NovaLux12/openclaw-umans-usage/actions/runs/49851773707",
         "head_branch": "main"
       },
       "health": "stale"
@@ -771,7 +771,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/rust-ts-setup/actions/runs/48302770877",
+        "html_url": "https://github.com/NovaLux12/rust-ts-setup/actions/runs/49797487872",
         "head_branch": "main"
       },
       "health": "stale"
