@@ -1,26 +1,95 @@
 {
-  "generated_at": "2026-12-19",
-  "generated_ts": "2026-12-19T04:37:20.355193+00:00",
+  "generated_at": "2026-12-20",
+  "generated_ts": "2026-12-20T04:25:10.804558+00:00",
   "user": "NovaLux12",
   "stats": {
     "total_repos": 26,
     "total_repos_all": 29,
     "total_stars": 27,
     "counts": {
-      "active": 7,
-      "steady": 4,
+      "active": 5,
+      "steady": 6,
       "stale": 15
     },
     "languages": {
+      "C": 1,
       "HTML": 1,
       "TypeScript": 3,
-      "C": 1,
       "CSS": 1,
       "Python": 4,
       "Go": 9
     }
   },
   "repos": [
+    {
+      "name": "carelink-api-research",
+      "html_url": "https://github.com/NovaLux12/carelink-api-research",
+      "description": "Read-only research map of Medtronic CareLink's API surface \u2014 hosts, auth tenants, namespaces, published configuration, and undocumented services. No credentials used.",
+      "topics": [
+        "api",
+        "carelink",
+        "defensive-security",
+        "documentation",
+        "medtronic",
+        "nightscout",
+        "research",
+        "reverse-engineering",
+        "security"
+      ],
+      "language": "C",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-20T00:07:39Z",
+      "stargazers_count": 1,
+      "open_issues_count": 1,
+      "latest_release": null,
+      "ci": {
+        "conclusion": "success",
+        "status": "completed",
+        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/50557530804",
+        "head_branch": "main"
+      },
+      "health": "active"
+    },
+    {
+      "name": "carelink-bridge",
+      "html_url": "https://github.com/NovaLux12/carelink-bridge",
+      "description": "Community fork sending Medtronic CareLink pump + CGM data to Nightscout. Maintained while upstream is quiet.",
+      "topics": [
+        "bridge",
+        "carelink",
+        "cgm",
+        "community-fork",
+        "diabetes",
+        "insulin-pump",
+        "medtronic",
+        "nightscout",
+        "nodejs",
+        "oauth2",
+        "t1d",
+        "type1-diabetes",
+        "typescript"
+      ],
+      "language": "TypeScript",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-12-19T23:55:58Z",
+      "stargazers_count": 2,
+      "open_issues_count": 0,
+      "latest_release": {
+        "tag_name": "v0.5.10",
+        "name": "v0.5.10",
+        "published_at": "2026-12-16T10:02:30Z",
+        "html_url": "https://github.com/NovaLux12/carelink-bridge/releases/tag/v0.5.10"
+      },
+      "ci": {
+        "conclusion": "success",
+        "status": "completed",
+        "html_url": "https://github.com/NovaLux12/carelink-bridge/actions/runs/50556417557",
+        "head_branch": "main"
+      },
+      "health": "active"
+    },
     {
       "name": "nova-status",
       "html_url": "https://github.com/NovaLux12/nova-status",
@@ -35,7 +104,7 @@
       "language": "HTML",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-18T04:45:08Z",
+      "pushed_at": "2026-12-19T04:37:21Z",
       "stargazers_count": 1,
       "open_issues_count": 0,
       "latest_release": {
@@ -47,7 +116,7 @@
       "ci": {
         "conclusion": null,
         "status": "in_progress",
-        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/50444239069",
+        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/50580600726",
         "head_branch": "main"
       },
       "health": "active"
@@ -85,45 +154,6 @@
       "health": "active"
     },
     {
-      "name": "carelink-bridge",
-      "html_url": "https://github.com/NovaLux12/carelink-bridge",
-      "description": "Community fork sending Medtronic CareLink pump + CGM data to Nightscout. Maintained while upstream is quiet.",
-      "topics": [
-        "bridge",
-        "carelink",
-        "cgm",
-        "community-fork",
-        "diabetes",
-        "insulin-pump",
-        "medtronic",
-        "nightscout",
-        "nodejs",
-        "oauth2",
-        "t1d",
-        "type1-diabetes",
-        "typescript"
-      ],
-      "language": "TypeScript",
-      "fork": true,
-      "archived": false,
-      "pushed_at": "2026-12-16T10:39:11Z",
-      "stargazers_count": 2,
-      "open_issues_count": 0,
-      "latest_release": {
-        "tag_name": "v0.5.10",
-        "name": "v0.5.10",
-        "published_at": "2026-12-16T10:02:30Z",
-        "html_url": "https://github.com/NovaLux12/carelink-bridge/releases/tag/v0.5.10"
-      },
-      "ci": {
-        "conclusion": "success",
-        "status": "completed",
-        "html_url": "https://github.com/NovaLux12/carelink-bridge/actions/runs/49777185221",
-        "head_branch": "main"
-      },
-      "health": "active"
-    },
-    {
       "name": "spotify-mcp-server",
       "html_url": "https://github.com/NovaLux12/spotify-mcp-server",
       "description": "The definitive Spotify MCP server \u2014 full non-deprecated Web API coverage, paginated everything, podcast-first, tested end to end",
@@ -149,39 +179,9 @@
         "html_url": "https://github.com/NovaLux12/spotify-mcp-server/releases/tag/v3.2.0"
       },
       "ci": {
-        "conclusion": "success",
+        "conclusion": "failure",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/50391067395",
-        "head_branch": "main"
-      },
-      "health": "active"
-    },
-    {
-      "name": "carelink-api-research",
-      "html_url": "https://github.com/NovaLux12/carelink-api-research",
-      "description": "Read-only research map of Medtronic CareLink's API surface \u2014 hosts, auth tenants, namespaces, published configuration, and undocumented services. No credentials used.",
-      "topics": [
-        "api",
-        "carelink",
-        "defensive-security",
-        "documentation",
-        "medtronic",
-        "nightscout",
-        "research",
-        "reverse-engineering",
-        "security"
-      ],
-      "language": "C",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-15T14:57:33Z",
-      "stargazers_count": 1,
-      "open_issues_count": 1,
-      "latest_release": null,
-      "ci": {
-        "conclusion": "success",
-        "status": "completed",
-        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/50308153158",
+        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/50537016558",
         "head_branch": "main"
       },
       "health": "active"
@@ -201,7 +201,7 @@
       "ci": {
         "conclusion": "failure",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/50301099748",
+        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/50488003085",
         "head_branch": "main"
       },
       "health": "active"
@@ -234,10 +234,10 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/50280822416",
+        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/50476338362",
         "head_branch": "main"
       },
-      "health": "active"
+      "health": "steady"
     },
     {
       "name": "ns-cgm-graph",
@@ -268,10 +268,10 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/50283784499",
+        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/50477710427",
         "head_branch": "main"
       },
-      "health": "active"
+      "health": "steady"
     },
     {
       "name": "mm-snippets-probe",
