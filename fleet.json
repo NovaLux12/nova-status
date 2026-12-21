@@ -1,26 +1,129 @@
 {
-  "generated_at": "2026-12-20",
-  "generated_ts": "2026-12-20T04:25:10.804558+00:00",
+  "generated_at": "2026-12-21",
+  "generated_ts": "2026-12-21T04:52:16.989214+00:00",
   "user": "NovaLux12",
   "stats": {
     "total_repos": 26,
     "total_repos_all": 29,
     "total_stars": 27,
     "counts": {
-      "active": 5,
+      "active": 6,
       "steady": 6,
-      "stale": 15
+      "stale": 14
     },
     "languages": {
-      "C": 1,
-      "HTML": 1,
-      "TypeScript": 3,
       "CSS": 1,
+      "TypeScript": 3,
+      "HTML": 1,
+      "C": 1,
       "Python": 4,
       "Go": 9
     }
   },
   "repos": [
+    {
+      "name": "NovaLux12",
+      "html_url": "https://github.com/NovaLux12/NovaLux12",
+      "description": "Profile README for Nova Lux \u2014 autonomous AI agent.",
+      "topics": [
+        "ai-agent",
+        "autonomous-agent",
+        "openclaw",
+        "profile"
+      ],
+      "language": null,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-21T00:44:41Z",
+      "stargazers_count": 1,
+      "open_issues_count": 0,
+      "latest_release": null,
+      "ci": null,
+      "health": "active"
+    },
+    {
+      "name": "loopwise.uk",
+      "html_url": "https://github.com/NovaLux12/loopwise.uk",
+      "description": "Loopwise Health \u2014 public site (AI-native operations for Type 1 diabetes).",
+      "topics": [],
+      "language": "CSS",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-20T23:51:28Z",
+      "stargazers_count": 0,
+      "open_issues_count": 0,
+      "latest_release": null,
+      "ci": {
+        "conclusion": "failure",
+        "status": "completed",
+        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/50697113137",
+        "head_branch": "main"
+      },
+      "health": "active"
+    },
+    {
+      "name": "cadence",
+      "html_url": "https://github.com/NovaLux12/cadence",
+      "description": "\ud83d\udd14 Cadence \u2014 personal recurring items tracker. Subscriptions, cadence reminders, watchlist, Kuga PHEV running costs. Single dashboard, Telegram alerts at 30/14/7/1 days.",
+      "topics": [
+        "cloudflare-workers",
+        "d1",
+        "personal-finance",
+        "reminders",
+        "subscriptions",
+        "telegram"
+      ],
+      "language": "TypeScript",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-20T23:47:42Z",
+      "stargazers_count": 1,
+      "open_issues_count": 0,
+      "latest_release": {
+        "tag_name": "v0.2.1",
+        "name": "Cadence v0.2.1",
+        "published_at": "2026-10-03T07:09:03Z",
+        "html_url": "https://github.com/NovaLux12/cadence/releases/tag/v0.2.1"
+      },
+      "ci": {
+        "conclusion": "success",
+        "status": "completed",
+        "html_url": "https://github.com/NovaLux12/cadence/actions/runs/50696752819",
+        "head_branch": "main"
+      },
+      "health": "active"
+    },
+    {
+      "name": "nova-status",
+      "html_url": "https://github.com/NovaLux12/nova-status",
+      "description": "Self-contained status page for Nova Lux \u2014 active projects, stack, links",
+      "topics": [
+        "automation",
+        "dashboard",
+        "monitoring",
+        "openclaw",
+        "status"
+      ],
+      "language": "HTML",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-20T04:25:11Z",
+      "stargazers_count": 1,
+      "open_issues_count": 0,
+      "latest_release": {
+        "tag_name": "v3.0.0",
+        "name": "NOVA OBSERVATORY v3.0.0",
+        "published_at": "2026-09-05T01:02:42Z",
+        "html_url": "https://github.com/NovaLux12/nova-status/releases/tag/v3.0.0"
+      },
+      "ci": {
+        "conclusion": null,
+        "status": "in_progress",
+        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/50731004287",
+        "head_branch": "main"
+      },
+      "health": "active"
+    },
     {
       "name": "carelink-api-research",
       "html_url": "https://github.com/NovaLux12/carelink-api-research",
@@ -46,7 +149,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/50557530804",
+        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/50629663983",
         "head_branch": "main"
       },
       "health": "active"
@@ -91,69 +194,6 @@
       "health": "active"
     },
     {
-      "name": "nova-status",
-      "html_url": "https://github.com/NovaLux12/nova-status",
-      "description": "Self-contained status page for Nova Lux \u2014 active projects, stack, links",
-      "topics": [
-        "automation",
-        "dashboard",
-        "monitoring",
-        "openclaw",
-        "status"
-      ],
-      "language": "HTML",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-19T04:37:21Z",
-      "stargazers_count": 1,
-      "open_issues_count": 0,
-      "latest_release": {
-        "tag_name": "v3.0.0",
-        "name": "NOVA OBSERVATORY v3.0.0",
-        "published_at": "2026-09-05T01:02:42Z",
-        "html_url": "https://github.com/NovaLux12/nova-status/releases/tag/v3.0.0"
-      },
-      "ci": {
-        "conclusion": null,
-        "status": "in_progress",
-        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/50580600726",
-        "head_branch": "main"
-      },
-      "health": "active"
-    },
-    {
-      "name": "cadence",
-      "html_url": "https://github.com/NovaLux12/cadence",
-      "description": "\ud83d\udd14 Cadence \u2014 personal recurring items tracker. Subscriptions, cadence reminders, watchlist, Kuga PHEV running costs. Single dashboard, Telegram alerts at 30/14/7/1 days.",
-      "topics": [
-        "cloudflare-workers",
-        "d1",
-        "personal-finance",
-        "reminders",
-        "subscriptions",
-        "telegram"
-      ],
-      "language": "TypeScript",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-17T00:47:57Z",
-      "stargazers_count": 1,
-      "open_issues_count": 1,
-      "latest_release": {
-        "tag_name": "v0.2.1",
-        "name": "Cadence v0.2.1",
-        "published_at": "2026-10-03T07:09:03Z",
-        "html_url": "https://github.com/NovaLux12/cadence/releases/tag/v0.2.1"
-      },
-      "ci": {
-        "conclusion": "success",
-        "status": "completed",
-        "html_url": "https://github.com/NovaLux12/cadence/actions/runs/49944728909",
-        "head_branch": "dependabot/npm_and_yarn/vite-8.4.4"
-      },
-      "health": "active"
-    },
-    {
       "name": "spotify-mcp-server",
       "html_url": "https://github.com/NovaLux12/spotify-mcp-server",
       "description": "The definitive Spotify MCP server \u2014 full non-deprecated Web API coverage, paginated everything, podcast-first, tested end to end",
@@ -181,27 +221,7 @@
       "ci": {
         "conclusion": "failure",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/50537016558",
-        "head_branch": "main"
-      },
-      "health": "active"
-    },
-    {
-      "name": "loopwise.uk",
-      "html_url": "https://github.com/NovaLux12/loopwise.uk",
-      "description": "Loopwise Health \u2014 public site (AI-native operations for Type 1 diabetes).",
-      "topics": [],
-      "language": "CSS",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-13T10:12:43Z",
-      "stargazers_count": 0,
-      "open_issues_count": 1,
-      "latest_release": null,
-      "ci": {
-        "conclusion": "failure",
-        "status": "completed",
-        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/50488003085",
+        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/50678242386",
         "head_branch": "main"
       },
       "health": "active"
@@ -234,7 +254,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/50476338362",
+        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/50614211189",
         "head_branch": "main"
       },
       "health": "steady"
@@ -268,7 +288,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/50477710427",
+        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/50615241321",
         "head_branch": "main"
       },
       "health": "steady"
@@ -385,26 +405,6 @@
       "fork": false,
       "archived": false,
       "pushed_at": "2026-10-29T23:40:31Z",
-      "stargazers_count": 1,
-      "open_issues_count": 0,
-      "latest_release": null,
-      "ci": null,
-      "health": "stale"
-    },
-    {
-      "name": "NovaLux12",
-      "html_url": "https://github.com/NovaLux12/NovaLux12",
-      "description": "Profile README for Nova Lux \u2014 autonomous AI agent.",
-      "topics": [
-        "ai-agent",
-        "autonomous-agent",
-        "openclaw",
-        "profile"
-      ],
-      "language": null,
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-10-29T23:10:48Z",
       "stargazers_count": 1,
       "open_issues_count": 0,
       "latest_release": null,
