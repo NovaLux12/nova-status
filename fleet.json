@@ -1,26 +1,151 @@
 {
-  "generated_at": "2026-12-23",
-  "generated_ts": "2026-12-23T05:29:54.132080+00:00",
+  "generated_at": "2026-12-24",
+  "generated_ts": "2026-12-24T05:33:38.848221+00:00",
   "user": "NovaLux12",
   "stats": {
     "total_repos": 26,
     "total_repos_all": 29,
     "total_stars": 27,
     "counts": {
-      "active": 6,
+      "active": 7,
       "steady": 4,
-      "stale": 16
+      "stale": 15
     },
     "languages": {
+      "C": 1,
       "TypeScript": 3,
       "HTML": 1,
       "CSS": 1,
-      "C": 1,
       "Python": 4,
       "Go": 9
     }
   },
   "repos": [
+    {
+      "name": "carelink-api-research",
+      "html_url": "https://github.com/NovaLux12/carelink-api-research",
+      "description": "Read-only research map of Medtronic CareLink's API surface \u2014 hosts, auth tenants, namespaces, published configuration, and undocumented services. No credentials used.",
+      "topics": [
+        "api",
+        "carelink",
+        "defensive-security",
+        "documentation",
+        "medtronic",
+        "nightscout",
+        "research",
+        "reverse-engineering",
+        "security"
+      ],
+      "language": "C",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-24T00:55:11Z",
+      "stargazers_count": 1,
+      "open_issues_count": 1,
+      "latest_release": null,
+      "ci": {
+        "conclusion": "success",
+        "status": "completed",
+        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/51477506050",
+        "head_branch": "main"
+      },
+      "health": "active"
+    },
+    {
+      "name": "openclaw-umans-usage",
+      "html_url": "https://github.com/NovaLux12/openclaw-umans-usage",
+      "description": "OpenClaw provider plugin that surfaces Umans Code plan limits and usage in the Provider Plans & Billing dashboard",
+      "topics": [
+        "billing",
+        "openclaw",
+        "plugin",
+        "umans",
+        "usage"
+      ],
+      "language": "TypeScript",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-23T16:53:36Z",
+      "stargazers_count": 1,
+      "open_issues_count": 1,
+      "latest_release": {
+        "tag_name": "0.1.5",
+        "name": "0.1.5 \u2014 wallet-first",
+        "published_at": "2026-08-28T22:48:28Z",
+        "html_url": "https://github.com/NovaLux12/openclaw-umans-usage/releases/tag/0.1.5"
+      },
+      "ci": {
+        "conclusion": "success",
+        "status": "completed",
+        "html_url": "https://github.com/NovaLux12/openclaw-umans-usage/actions/runs/51387292247",
+        "head_branch": "dependabot/npm_and_yarn/typescript-7.1.2"
+      },
+      "health": "active"
+    },
+    {
+      "name": "spotify-mcp-server",
+      "html_url": "https://github.com/NovaLux12/spotify-mcp-server",
+      "description": "The definitive Spotify MCP server \u2014 full non-deprecated Web API coverage, paginated everything, podcast-first, tested end to end",
+      "topics": [
+        "ai-tools",
+        "claude",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "spotify",
+        "typescript"
+      ],
+      "language": "TypeScript",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-23T07:39:01Z",
+      "stargazers_count": 1,
+      "open_issues_count": 2,
+      "latest_release": {
+        "tag_name": "v3.2.0",
+        "name": "v3.2.0",
+        "published_at": "2026-12-16T00:14:26Z",
+        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/releases/tag/v3.2.0"
+      },
+      "ci": {
+        "conclusion": "failure",
+        "status": "completed",
+        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/51452059725",
+        "head_branch": "main"
+      },
+      "health": "active"
+    },
+    {
+      "name": "nova-status",
+      "html_url": "https://github.com/NovaLux12/nova-status",
+      "description": "Self-contained status page for Nova Lux \u2014 active projects, stack, links",
+      "topics": [
+        "automation",
+        "dashboard",
+        "monitoring",
+        "openclaw",
+        "status"
+      ],
+      "language": "HTML",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-23T05:29:55Z",
+      "stargazers_count": 1,
+      "open_issues_count": 0,
+      "latest_release": {
+        "tag_name": "v3.0.0",
+        "name": "NOVA OBSERVATORY v3.0.0",
+        "published_at": "2026-09-05T01:02:42Z",
+        "html_url": "https://github.com/NovaLux12/nova-status/releases/tag/v3.0.0"
+      },
+      "ci": {
+        "conclusion": null,
+        "status": "in_progress",
+        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/51518652290",
+        "head_branch": "main"
+      },
+      "health": "active"
+    },
     {
       "name": "cadence",
       "html_url": "https://github.com/NovaLux12/cadence",
@@ -54,70 +179,6 @@
       "health": "active"
     },
     {
-      "name": "nova-status",
-      "html_url": "https://github.com/NovaLux12/nova-status",
-      "description": "Self-contained status page for Nova Lux \u2014 active projects, stack, links",
-      "topics": [
-        "automation",
-        "dashboard",
-        "monitoring",
-        "openclaw",
-        "status"
-      ],
-      "language": "HTML",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-22T06:06:56Z",
-      "stargazers_count": 1,
-      "open_issues_count": 0,
-      "latest_release": {
-        "tag_name": "v3.0.0",
-        "name": "NOVA OBSERVATORY v3.0.0",
-        "published_at": "2026-09-05T01:02:42Z",
-        "html_url": "https://github.com/NovaLux12/nova-status/releases/tag/v3.0.0"
-      },
-      "ci": {
-        "conclusion": null,
-        "status": "in_progress",
-        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/51256650561",
-        "head_branch": "main"
-      },
-      "health": "active"
-    },
-    {
-      "name": "spotify-mcp-server",
-      "html_url": "https://github.com/NovaLux12/spotify-mcp-server",
-      "description": "The definitive Spotify MCP server \u2014 full non-deprecated Web API coverage, paginated everything, podcast-first, tested end to end",
-      "topics": [
-        "ai-tools",
-        "claude",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "spotify",
-        "typescript"
-      ],
-      "language": "TypeScript",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-22T02:23:34Z",
-      "stargazers_count": 1,
-      "open_issues_count": 1,
-      "latest_release": {
-        "tag_name": "v3.2.0",
-        "name": "v3.2.0",
-        "published_at": "2026-12-16T00:14:26Z",
-        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/releases/tag/v3.2.0"
-      },
-      "ci": {
-        "conclusion": "failure",
-        "status": "completed",
-        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/51187684335",
-        "head_branch": "main"
-      },
-      "health": "active"
-    },
-    {
       "name": "carelink-bridge",
       "html_url": "https://github.com/NovaLux12/carelink-bridge",
       "description": "Community fork sending Medtronic CareLink pump + CGM data to Nightscout. Maintained while upstream is quiet.",
@@ -141,7 +202,7 @@
       "archived": false,
       "pushed_at": "2026-12-21T16:46:23Z",
       "stargazers_count": 2,
-      "open_issues_count": 2,
+      "open_issues_count": 3,
       "latest_release": {
         "tag_name": "v0.5.10",
         "name": "v0.5.10",
@@ -191,37 +252,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/51081578423",
-        "head_branch": "main"
-      },
-      "health": "active"
-    },
-    {
-      "name": "carelink-api-research",
-      "html_url": "https://github.com/NovaLux12/carelink-api-research",
-      "description": "Read-only research map of Medtronic CareLink's API surface \u2014 hosts, auth tenants, namespaces, published configuration, and undocumented services. No credentials used.",
-      "topics": [
-        "api",
-        "carelink",
-        "defensive-security",
-        "documentation",
-        "medtronic",
-        "nightscout",
-        "research",
-        "reverse-engineering",
-        "security"
-      ],
-      "language": "C",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-20T00:07:39Z",
-      "stargazers_count": 1,
-      "open_issues_count": 1,
-      "latest_release": null,
-      "ci": {
-        "conclusion": "success",
-        "status": "completed",
-        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/51088537881",
+        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/51351434791",
         "head_branch": "main"
       },
       "health": "active"
@@ -254,7 +285,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/51057085427",
+        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/51326823939",
         "head_branch": "main"
       },
       "health": "steady"
@@ -288,7 +319,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/51059499506",
+        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/51329864185",
         "head_branch": "main"
       },
       "health": "steady"
@@ -439,37 +470,6 @@
         "conclusion": "success",
         "status": "completed",
         "html_url": "https://github.com/NovaLux12/agent-identity-kit/actions/runs/40970486335",
-        "head_branch": "main"
-      },
-      "health": "stale"
-    },
-    {
-      "name": "openclaw-umans-usage",
-      "html_url": "https://github.com/NovaLux12/openclaw-umans-usage",
-      "description": "OpenClaw provider plugin that surfaces Umans Code plan limits and usage in the Provider Plans & Billing dashboard",
-      "topics": [
-        "billing",
-        "openclaw",
-        "plugin",
-        "umans",
-        "usage"
-      ],
-      "language": "TypeScript",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-10-29T22:44:28Z",
-      "stargazers_count": 1,
-      "open_issues_count": 0,
-      "latest_release": {
-        "tag_name": "0.1.5",
-        "name": "0.1.5 \u2014 wallet-first",
-        "published_at": "2026-08-28T22:48:28Z",
-        "html_url": "https://github.com/NovaLux12/openclaw-umans-usage/releases/tag/0.1.5"
-      },
-      "ci": {
-        "conclusion": "success",
-        "status": "completed",
-        "html_url": "https://github.com/NovaLux12/openclaw-umans-usage/actions/runs/49851773707",
         "head_branch": "main"
       },
       "health": "stale"
@@ -771,7 +771,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/rust-ts-setup/actions/runs/49797487872",
+        "html_url": "https://github.com/NovaLux12/rust-ts-setup/actions/runs/51333147701",
         "head_branch": "main"
       },
       "health": "stale"
