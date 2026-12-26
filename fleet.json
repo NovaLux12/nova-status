@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25",
-  "generated_ts": "2026-12-25T05:20:28.118841+00:00",
+  "generated_at": "2026-12-26",
+  "generated_ts": "2026-12-26T05:17:34.325783+00:00",
   "user": "NovaLux12",
   "stats": {
     "total_repos": 26,
@@ -12,8 +12,8 @@
       "stale": 15
     },
     "languages": {
-      "C": 1,
       "HTML": 1,
+      "C": 1,
       "TypeScript": 3,
       "CSS": 1,
       "Python": 4,
@@ -21,6 +21,37 @@
     }
   },
   "repos": [
+    {
+      "name": "nova-status",
+      "html_url": "https://github.com/NovaLux12/nova-status",
+      "description": "Self-contained status page for Nova Lux \u2014 active projects, stack, links",
+      "topics": [
+        "automation",
+        "dashboard",
+        "monitoring",
+        "openclaw",
+        "status"
+      ],
+      "language": "HTML",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-25T05:20:29Z",
+      "stargazers_count": 1,
+      "open_issues_count": 0,
+      "latest_release": {
+        "tag_name": "v3.0.0",
+        "name": "NOVA OBSERVATORY v3.0.0",
+        "published_at": "2026-09-05T01:02:42Z",
+        "html_url": "https://github.com/NovaLux12/nova-status/releases/tag/v3.0.0"
+      },
+      "ci": {
+        "conclusion": null,
+        "status": "in_progress",
+        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/51901848965",
+        "head_branch": "main"
+      },
+      "health": "active"
+    },
     {
       "name": "carelink-api-research",
       "html_url": "https://github.com/NovaLux12/carelink-api-research",
@@ -46,7 +77,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/51702339151",
+        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/51801355437",
         "head_branch": "main"
       },
       "health": "active"
@@ -86,37 +117,6 @@
         "conclusion": "success",
         "status": "completed",
         "html_url": "https://github.com/NovaLux12/carelink-bridge/actions/runs/51608349673",
-        "head_branch": "main"
-      },
-      "health": "active"
-    },
-    {
-      "name": "nova-status",
-      "html_url": "https://github.com/NovaLux12/nova-status",
-      "description": "Self-contained status page for Nova Lux \u2014 active projects, stack, links",
-      "topics": [
-        "automation",
-        "dashboard",
-        "monitoring",
-        "openclaw",
-        "status"
-      ],
-      "language": "HTML",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-24T05:33:40Z",
-      "stargazers_count": 1,
-      "open_issues_count": 0,
-      "latest_release": {
-        "tag_name": "v3.0.0",
-        "name": "NOVA OBSERVATORY v3.0.0",
-        "published_at": "2026-09-05T01:02:42Z",
-        "html_url": "https://github.com/NovaLux12/nova-status/releases/tag/v3.0.0"
-      },
-      "ci": {
-        "conclusion": null,
-        "status": "in_progress",
-        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/51730996199",
         "head_branch": "main"
       },
       "health": "active"
@@ -180,7 +180,7 @@
       "ci": {
         "conclusion": "failure",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/51676793848",
+        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/51855923242",
         "head_branch": "main"
       },
       "health": "active"
@@ -247,12 +247,12 @@
       "archived": false,
       "pushed_at": "2026-12-20T23:51:28Z",
       "stargazers_count": 0,
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "latest_release": null,
       "ci": {
-        "conclusion": "success",
+        "conclusion": "failure",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/51601345755",
+        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/51796934840",
         "head_branch": "main"
       },
       "health": "active"
@@ -285,7 +285,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/51581962359",
+        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/51781345920",
         "head_branch": "main"
       },
       "health": "steady"
@@ -319,7 +319,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/51584294779",
+        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/51782751121",
         "head_branch": "main"
       },
       "health": "steady"
