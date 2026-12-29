@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28",
-  "generated_ts": "2026-12-28T05:37:27.776121+00:00",
+  "generated_at": "2026-12-29",
+  "generated_ts": "2026-12-29T06:37:08.190482+00:00",
   "user": "NovaLux12",
   "stats": {
     "total_repos": 26,
@@ -12,32 +12,84 @@
       "stale": 15
     },
     "languages": {
-      "CSS": 1,
-      "HTML": 1,
-      "C": 1,
       "TypeScript": 3,
+      "HTML": 1,
+      "CSS": 1,
+      "C": 1,
       "Python": 4,
       "Go": 9
     }
   },
   "repos": [
     {
-      "name": "loopwise.uk",
-      "html_url": "https://github.com/NovaLux12/loopwise.uk",
-      "description": "Loopwise Health \u2014 public site (AI-native operations for Type 1 diabetes).",
-      "topics": [],
-      "language": "CSS",
+      "name": "spotify-mcp-server",
+      "html_url": "https://github.com/NovaLux12/spotify-mcp-server",
+      "description": "The definitive Spotify MCP server \u2014 full non-deprecated Web API coverage, paginated everything, podcast-first, tested end to end",
+      "topics": [
+        "ai-tools",
+        "claude",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "spotify",
+        "typescript"
+      ],
+      "language": "TypeScript",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-27T23:47:33Z",
-      "stargazers_count": 0,
-      "open_issues_count": 0,
-      "latest_release": null,
+      "pushed_at": "2026-12-29T02:23:41Z",
+      "stargazers_count": 1,
+      "open_issues_count": 3,
+      "latest_release": {
+        "tag_name": "v3.2.0",
+        "name": "v3.2.0",
+        "published_at": "2026-12-16T00:14:26Z",
+        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/releases/tag/v3.2.0"
+      },
+      "ci": {
+        "conclusion": "failure",
+        "status": "completed",
+        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/52432716324",
+        "head_branch": "dependabot/npm_and_yarn/development-minor-patch-4c4516209e"
+      },
+      "health": "active"
+    },
+    {
+      "name": "carelink-bridge",
+      "html_url": "https://github.com/NovaLux12/carelink-bridge",
+      "description": "Community fork sending Medtronic CareLink pump + CGM data to Nightscout. Maintained while upstream is quiet.",
+      "topics": [
+        "bridge",
+        "carelink",
+        "cgm",
+        "community-fork",
+        "diabetes",
+        "insulin-pump",
+        "medtronic",
+        "nightscout",
+        "nodejs",
+        "oauth2",
+        "t1d",
+        "type1-diabetes",
+        "typescript"
+      ],
+      "language": "TypeScript",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-12-28T16:44:20Z",
+      "stargazers_count": 2,
+      "open_issues_count": 1,
+      "latest_release": {
+        "tag_name": "v0.5.10",
+        "name": "v0.5.10",
+        "published_at": "2026-12-16T10:02:30Z",
+        "html_url": "https://github.com/NovaLux12/carelink-bridge/releases/tag/v0.5.10"
+      },
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/52190176197",
-        "head_branch": "fix/deploy-pin-loop-guard"
+        "html_url": "https://github.com/NovaLux12/carelink-bridge/actions/runs/52344461699",
+        "head_branch": "main"
       },
       "health": "active"
     },
@@ -55,7 +107,7 @@
       "language": "HTML",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-27T05:03:37Z",
+      "pushed_at": "2026-12-28T05:37:29Z",
       "stargazers_count": 1,
       "open_issues_count": 0,
       "latest_release": {
@@ -67,7 +119,27 @@
       "ci": {
         "conclusion": null,
         "status": "in_progress",
-        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/52232934057",
+        "html_url": "https://github.com/NovaLux12/nova-status/actions/runs/52465755863",
+        "head_branch": "main"
+      },
+      "health": "active"
+    },
+    {
+      "name": "loopwise.uk",
+      "html_url": "https://github.com/NovaLux12/loopwise.uk",
+      "description": "Loopwise Health \u2014 public site (AI-native operations for Type 1 diabetes).",
+      "topics": [],
+      "language": "CSS",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-27T23:47:33Z",
+      "stargazers_count": 0,
+      "open_issues_count": 0,
+      "latest_release": null,
+      "ci": {
+        "conclusion": "success",
+        "status": "completed",
+        "html_url": "https://github.com/NovaLux12/loopwise.uk/actions/runs/52342484464",
         "head_branch": "main"
       },
       "health": "active"
@@ -97,46 +169,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/52122728312",
-        "head_branch": "main"
-      },
-      "health": "active"
-    },
-    {
-      "name": "carelink-bridge",
-      "html_url": "https://github.com/NovaLux12/carelink-bridge",
-      "description": "Community fork sending Medtronic CareLink pump + CGM data to Nightscout. Maintained while upstream is quiet.",
-      "topics": [
-        "bridge",
-        "carelink",
-        "cgm",
-        "community-fork",
-        "diabetes",
-        "insulin-pump",
-        "medtronic",
-        "nightscout",
-        "nodejs",
-        "oauth2",
-        "t1d",
-        "type1-diabetes",
-        "typescript"
-      ],
-      "language": "TypeScript",
-      "fork": true,
-      "archived": false,
-      "pushed_at": "2026-12-24T14:49:50Z",
-      "stargazers_count": 2,
-      "open_issues_count": 0,
-      "latest_release": {
-        "tag_name": "v0.5.10",
-        "name": "v0.5.10",
-        "published_at": "2026-12-16T10:02:30Z",
-        "html_url": "https://github.com/NovaLux12/carelink-bridge/releases/tag/v0.5.10"
-      },
-      "ci": {
-        "conclusion": "success",
-        "status": "completed",
-        "html_url": "https://github.com/NovaLux12/carelink-bridge/actions/runs/51608349673",
+        "html_url": "https://github.com/NovaLux12/carelink-api-research/actions/runs/52349774741",
         "head_branch": "main"
       },
       "health": "active"
@@ -169,39 +202,6 @@
         "status": "completed",
         "html_url": "https://github.com/NovaLux12/openclaw-umans-usage/actions/runs/51387292247",
         "head_branch": "dependabot/npm_and_yarn/typescript-7.1.2"
-      },
-      "health": "active"
-    },
-    {
-      "name": "spotify-mcp-server",
-      "html_url": "https://github.com/NovaLux12/spotify-mcp-server",
-      "description": "The definitive Spotify MCP server \u2014 full non-deprecated Web API coverage, paginated everything, podcast-first, tested end to end",
-      "topics": [
-        "ai-tools",
-        "claude",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "spotify",
-        "typescript"
-      ],
-      "language": "TypeScript",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-23T07:39:01Z",
-      "stargazers_count": 1,
-      "open_issues_count": 2,
-      "latest_release": {
-        "tag_name": "v3.2.0",
-        "name": "v3.2.0",
-        "published_at": "2026-12-16T00:14:26Z",
-        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/releases/tag/v3.2.0"
-      },
-      "ci": {
-        "conclusion": "failure",
-        "status": "completed",
-        "html_url": "https://github.com/NovaLux12/spotify-mcp-server/actions/runs/52175280635",
-        "head_branch": "main"
       },
       "health": "active"
     },
@@ -285,7 +285,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/52102643402",
+        "html_url": "https://github.com/NovaLux12/ns-reports/actions/runs/52327005424",
         "head_branch": "main"
       },
       "health": "steady"
@@ -319,7 +319,7 @@
       "ci": {
         "conclusion": "success",
         "status": "completed",
-        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/52103569373",
+        "html_url": "https://github.com/NovaLux12/ns-cgm-graph/actions/runs/52321198445",
         "head_branch": "main"
       },
       "health": "steady"
